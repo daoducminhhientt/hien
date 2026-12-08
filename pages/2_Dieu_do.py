@@ -13,5 +13,3 @@ st.title("M2 Lệnh sản xuất và điều độ")
 # 4. Nút 'Lưu lịch' gọi P.save_schedule
 # 5. Chọn lệnh Đã lập lịch: bảng P.material_requirements, chọn ca, nút 'Tự phân công' (P.auto_assign), nút 'Phát lệnh' (P.release_order)
 # Gọi hàm nghiệp vụ qua show_error(...) để lỗi quy tắc hiện thành thông báo.
-
-st.info("Trang đang xây dựng (Buổi 3).")
