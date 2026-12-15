@@ -113,7 +113,8 @@ def material_requirements(ma_lsx):
            JOIN bom b ON b.ma_san_pham = l.ma_san_pham
            JOIN vat_tu v ON v.ma_vat_tu = b.ma_vat_tu
            WHERE l.ma_lsx = ?""",
-        (ma_lsx,)).assign(thieu=lambda d: (d["can"] - d["ton"]).clip(lower=0).round(3))
+        (ma_lsx,)
+    ).assign(thieu=lambda d: (d["can"] - d["ton"]).clip(lower=0).round(3))
 
 
 def schedule_orders(rule, start_day, orders=None):
